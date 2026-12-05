@@ -15,9 +15,9 @@
 <div align="center">
 
 ```cpp
-       > focus   : not failing school
-> discord : catchii69  
-> bio     : guns.lol/69
+       > focus   : lol soloq gold
+> discord : lil.puki
+> bio     : lilpuki.me
 ```
 
 </div>
