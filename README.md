@@ -1,9 +1,13 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=900&size=23&letterSpacing=high&pause=1000&color=3695D2A7&background=FF000000&center=true&width=435&lines=Ahmet+-+%22lilpuki%22" alt="Typing SVG" /></a>
+  <a href="https://lilpuki.me">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=BD93F9&center=true&vCenter=true&width=500&lines=Ahmet+-+%22lilpuki%22" alt="Ahmet - &quot;lilpuki&quot;" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=900&size=19&letterSpacing=high&pause=1000&color=D2D2D2&background=FF000000&center=true&width=435&lines=discord+%3A+lil.puki" alt="Typing SVG" /></a>
+  <a href="https://lilpuki.me">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=discord:+lil.puki" alt="discord: lil.puki" />
+  </a>
 </p>
 
 <p align="center">──────────</p>
@@ -11,8 +15,8 @@
 <div align="center">
 
 ```cpp
-       > focus   : lol soloq gold
-> discord : lil.puki  
+> focus   : lol soloq gold
+> discord : lil.puki
 > bio     : lilpuki.me
 ```
 
@@ -21,5 +25,5 @@
 <p align="center">──────────</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lilpukii&color=BD93F9&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=lilpukii&color=BD93F9&style=flat-square" alt="profil görüntülenme sayısı" />
 </p>
