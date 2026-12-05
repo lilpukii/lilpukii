@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=900&size=23&letterSpacing=high&duration=10000&pause=1000&color=3695D2A7&background=FF000000&center=true&width=435&lines=Ahmet+-+%22lilpuki%22;discord+%3A+lil.puki" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=900&size=23&letterSpacing=high&pause=1000&color=3695D2A7&background=FF000000&center=true&width=435&lines=Ahmet+-+%22lilpuki%22;discord+%3A+lil.puki" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
