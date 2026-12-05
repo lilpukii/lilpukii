@@ -16,8 +16,8 @@
 
 ```cpp
 > focus   : lol soloq gold
-> discord : lil.puki
-> bio     : lilpuki.me
+> discord : lil.puki      
+> bio     : lilpuki.me    
 ```
 
 </div>
