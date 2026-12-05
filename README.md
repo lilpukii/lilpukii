@@ -25,5 +25,5 @@
 <p align="center">──────────</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cattchii&color=BD93F9&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=lilpukii&color=BD93F9&style=flat-square" />
 </p>
