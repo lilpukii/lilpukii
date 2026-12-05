@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=discord:+catchii69;guns.lol/69" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&lines=discord:+lil.puki;guns.lol/lilpuki" />
   </a>
 </p>
 
